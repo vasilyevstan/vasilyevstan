@@ -227,6 +227,18 @@ v28.2 added striped cream rally flaps behind the rear tyres, braced on carbon st
   <img src="../assets/zombies-history/20-v28-3-van-rear.jpg" width="100%" alt="v28.3 studio rear view of the sports van with black mud flaps carrying a bone zombie skull and ZOMBIES wordmark">
 </p>
 
+## v28.5 — underfoot in the clearing
+
+The clearing gained three low folds of moss and exposed shale, sculpted in Blender. Two flank the approach to the porch; the third comes into view when you orbit behind the house. The leaf litter runs over the rises, leaving the middle open.
+
+![The open approach to the house, with a low outcrop in the leaf litter to the left of the steps](../assets/zombies-history/24-v28-5-clearing.jpg)
+
+## v28.6.2 — a grenade you can't mistake
+
+The grenade was still the original kit's smooth blue-grey ball with a lever, and as an IDKFA ghost it looked like a lidded jar. The supplies script now models it as a pineapple frag grenade: an olive body broken into deep square lugs, a yellow band under a dark fuze, the spoon down one flank and a pull ring off the other, tipped toward the board's raised camera. Opening the menu now also closes the drawer it would cover, so it no longer sits on top of the Hall of Fame.
+
+![The same board cell under IDKFA before and after: the old grenade ghost looks like a lidded jar, the new one is a segmented pineapple grenade with a pull ring; on the right, the new grenade rendered solid with olive lugs, a yellow band, a black fuze, a steel spoon and a ring](../assets/zombies-history/26-v28-6-2-grenade.jpg)
+
 ## The Warden and the van
 
 Two models were redesigned again and again: the Warden, the house's boss monster, and the van you need to escape in. The lineups show their major shape versions; the latest smaller refinements are recorded in the timeline above. Each is rendered from its own model file under the same studio light and camera, so the models can be compared side by side; in the game they sit in darker light.
@@ -244,9 +256,17 @@ The Warden has had eight looks. After its Blender rebuild on day 4 it stayed the
 | Hour 16 | A dark open mouth and loose slats hanging over its chest.                                                                                                                          | [#7]        |
 | Day 3   | A gaunt, horned figure with a skull face and a newly jointed head.                                                                                                                 | [#9]        |
 | Day 4   | Rebuilt in Blender as a timber giant of roots and splinters, with antlers, an ember heart and teeth.                                                                               | [#11]       |
-| Day 14  | The many-eyed giant from [`warden_model.py`](https://github.com/vasilyevstan/zombie-boardgame/blob/deaa3973d04eb0a919a9074f65ca7e29739beff6/assets/blender/warden_model.py): nine eyes, a needle maw, ribs, overlong clawed arms, a shroud, a shackle and a chain.             | [#56]       |
+| Day 14  | The many-eyed giant from [`warden_model.py`](https://github.com/vasilyevstan/zombie-boardgame/blob/7c77f2eaf23c4f4caf2f6c7b590b4f246d1f7607/assets/blender/warden_model.py): nine eyes, a needle maw, ribs, overlong clawed arms, a shroud, a shackle and a chain.             | [#56]       |
 | Day 17  | v27: vampire wings that stir with each breath and flare forward every few seconds.                                                                                                 | [#70]       |
 | Day 18  | v28, 22 hours later: an armature lets it knuckle-walk, using its arms as front legs with planted claws, in the woods, on the board and in cutscenes. The tile shows it mid-stride. | [#72]       |
+
+In v28.4 the Warden turned toward the porch but moved farther into the yard. In v28.4.1 it returned to its original spot beside the house. Only its gaze mirrors the angle of the parked van.
+
+![The van on the left and the Warden close to the right wall, both angled toward the porch](../assets/zombies-history/23-v28-4-1-landing-warden.jpg)
+
+In v28.6.1 the Warden kept that spot but turned 30° counter-clockwise from the van's mirrored angle, so it now looks out past the porch toward you.
+
+![The Warden beside the right wall, turned past the porch to face the viewer](../assets/zombies-history/25-v28-6-1-landing-warden.jpg)
 
 ### The van
 
@@ -261,11 +281,15 @@ The lineup captures eight major shape versions, ending with the sports kit. The 
 | Day 6  | An orange-and-white hippie getaway bus with flowers and a surfboard.                                                               | [#23]       |
 | Day 7  | v17: a spoiler, fender flares and separate wheels.                                                                                 | [#29]       |
 | Day 7  | v18: an aero kit, brake calipers and rotors, an exhaust and stripes.                                                               | [#31]       |
-| Day 16 | Rebuilt from a Blender script, [`van_model.py`](https://github.com/vasilyevstan/zombie-boardgame/blob/deaa3973d04eb0a919a9074f65ca7e29739beff6/assets/blender/van_model.py), as a rounder van with a peace sign.               | [#66]       |
+| Day 16 | Rebuilt from a Blender script, [`van_model.py`](https://github.com/vasilyevstan/zombie-boardgame/blob/7c77f2eaf23c4f4caf2f6c7b590b4f246d1f7607/assets/blender/van_model.py), as a rounder van with a peace sign.               | [#66]       |
 | Day 16 | An aerodynamic one-box with a teardrop body, wrap-around glass and deep-dish wheels.                                               | [#68]       |
 | Day 19 | v28.1: a sports kit — a cream GT wing between carbon endplates, a splitter, side skirts, a diffuser and stripes from nose to tail. | [#78]       |
 | Day 19 | v28.2: striped cream flaps behind the rear tyres on carbon stays.                                                                  | [#83]       |
 | Day 19 | v28.3: matte-black flaps with a raised zombie skull and ZOMBIES wordmark.                                                          | [#87]       |
+
+In v28.4 the old five-spoke dishes gave way to satin bronze alloys. Six spokes fork toward a machined silver lip, framing the brake rotor. The tyres and black skull flaps stayed put. On the landing page you can now drag up to see the van from ground level.
+
+![Side view of the sports van showing the forked bronze spokes and silver rim lips](../assets/zombies-history/21-v28-4-van-alloys.jpg)
 
 ## Behind the scenes
 

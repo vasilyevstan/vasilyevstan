@@ -41,3 +41,16 @@ _Personal projects; opinions are my own._ · [LinkedIn](https://www.linkedin.com
 - [Catanastan](projects/catanastan-edge-multiplayer.md): a multiplayer board game
   where the server keeps every move consistent.
   [Live demo](https://catanastan.syntal.workers.dev)
+- [3D designs](https://github.com/vasilyevstan/3d-design): my open Blender and 3D-printing
+  work, including [Margaret](articles/margaret-from-blender-to-a-printed-boat.md), the printed yacht.
+
+## More projects
+
+- [StanBlocksAds](https://github.com/vasilyevstan/StanBlocksAds): a local-first Chrome
+  ad and tracker blocker with no telemetry. Not on the Chrome Web Store.
+- [StanStock](https://github.com/vasilyevstan/stanstock): a local-first stock-research
+  app that records predictions so they cannot be edited later. Not investment advice.
+- [TravelStan](https://github.com/vasilyevstan/TravelStan): a flight-offer comparison
+  tool that runs on fictional data by default.
+- A private CI platform that starts short-lived Azure VMs for GitHub Actions jobs;
+  see [How I ship](how-i-ship.md).

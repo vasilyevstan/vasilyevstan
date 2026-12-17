@@ -49,7 +49,9 @@ _Personal projects; opinions are my own._ · [LinkedIn](https://www.linkedin.com
 ## More projects
 
 - [StanBlocksAds](https://github.com/vasilyevstan/StanBlocksAds): a local-first Chrome
-  ad and tracker blocker with no telemetry. Not on the Chrome Web Store.
+  ad and tracker blocker with no telemetry, protection presets, local rule editing and
+  per-tab statistics. [Unlisted Chrome Web Store item](https://chromewebstore.google.com/detail/stanblocksads/kkpbamnbnimidehfggknobdodndccogc)
+  for personal and family use, where installing extensions is permitted.
 - [TravelStan](https://github.com/vasilyevstan/TravelStan): a flight-offer comparison
   tool that runs on fictional data by default.
 - A private CI platform that starts short-lived Azure VMs for GitHub Actions jobs;
